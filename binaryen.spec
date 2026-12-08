@@ -1,7 +1,9 @@
 Name: binaryen
-Version: 133
-Release: 2
-Source0: https://github.com/WebAssembly/binaryen/archive/refs/tags/version_%{version}.tar.gz
+Version: 134
+Release: 1
+# The release tag is version_134.a. CMake's project version is 134, which is
+# what wasm-opt --version prints and what emscripten 7.0.4 expects.
+Source0: https://github.com/WebAssembly/binaryen/archive/refs/tags/version_134.a.tar.gz
 Summary: Optimizer and compiler/toolchain library for WebAssembly
 URL: https://github.com/WebAssembly/binaryen
 License: MIT
@@ -22,6 +24,7 @@ Optimizer and compiler/toolchain library for WebAssembly
 %{_bindir}/wasm-as
 %{_bindir}/wasm-ctor-eval
 %{_bindir}/wasm-dis
+%{_bindir}/wasm-embed
 %{_bindir}/wasm-emscripten-finalize
 %{_bindir}/wasm-fuzz-lattices
 %{_bindir}/wasm-fuzz-types
